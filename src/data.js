@@ -77,11 +77,13 @@ export const projects = [
     lines: ['$ scrapekit run books.yaml -o books.xlsx', 'page 1: 20 records', 'page 2: 20 records', '✓ 1000 records saved'],
   },
   {
-    title: 'AI Shorts Factory',
-    kind: 'AI automation',
-    text: 'A pipeline that produces short-form videos automatically: the script is written by an LLM, narrated with local text-to-speech and illustrated with generated images.',
-    tech: ['Python', 'Qwen', 'Piper TTS', 'ComfyUI'],
+    title: 'Ad Asset Portal',
+    kind: 'Web app · Internship',
+    text: 'Portal built during my internship where advertisers submit display-ad campaigns and creatives, and the team reviews and approves them. It has a status workflow, strict creative validation, PDF/ZIP export, an audit log and email notifications.',
+    tech: ['PHP', 'Yii2', 'MySQL', 'Bootstrap'],
+    repo: 'https://github.com/Teixeira1221/ad-management',
     visual: 'pipeline',
+    steps: ['Draft', 'Submitted', 'In review', 'Approved', 'Live'],
   },
 ]
 

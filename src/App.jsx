@@ -50,7 +50,7 @@ function ProjectVisual({ project }) {
   }
   return (
     <div className="pipeline" aria-hidden="true">
-      {['Topic', 'Script · LLM', 'Voice · TTS', 'Images', 'Video'].map((step) => (
+      {project.steps.map((step) => (
         <span key={step}>{step}</span>
       ))}
     </div>
@@ -186,7 +186,7 @@ function App() {
           index="02"
           label="Selected work"
           title="Ideas into working software."
-          intro="Automation tools with tests, CI pipelines and documentation, plus the game that earned my 20/20 final grade."
+          intro="Automation tools with tests, CI pipelines and documentation, a production web app from my internship, and the game that earned my 20/20 final grade."
         >
           <div className="projects-grid">
             {projects.map((p) => (
@@ -214,7 +214,6 @@ function App() {
                         Live demo ↗
                       </a>
                     )}
-                    {!p.repo && !p.live && <span className="muted">Private project</span>}
                   </div>
                 </div>
               </article>
