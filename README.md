@@ -1,16 +1,41 @@
-# React + Vite
+# Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Deploy](https://github.com/Teixeira1221/developer-portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/Teixeira1221/developer-portfolio/actions/workflows/deploy.yml)
 
-Currently, two official plugins are available:
+My personal portfolio: projects, experience and the services I offer as a Python & web automation developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**▶ Live site:** https://teixeira1221.github.io/developer-portfolio/
 
-## React Compiler
+![Portfolio preview](docs/preview.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech
 
-## Expanding the ESLint configuration
+- **React 19** + **Vite**
+- Plain CSS, with no UI framework, a responsive layout and a mobile menu
+- Fade-in on scroll with `IntersectionObserver` that respects `prefers-reduced-motion`
+- SEO and Open Graph meta tags for link previews
+- **GitHub Actions** lints, builds and deploys to **GitHub Pages** on every push to `main`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Structure
+
+```
+src/
+├── data.js    # all content (projects, experience, skills); edit here
+├── App.jsx    # layout and components
+├── App.css    # styles
+└── index.css  # design tokens and base styles
+```
+
+To add a project, add an entry to `projects` in `src/data.js`. The page updates by itself.
+
+## Run locally
+
+```bash
+npm install
+npm run dev      # http://localhost:5173/
+npm run build    # production build in dist/
+```
+
+## Contact
+
+Gabriel Duarte Teixeira · gabrielduteixeira062008@gmail.com · [GitHub](https://github.com/Teixeira1221)
