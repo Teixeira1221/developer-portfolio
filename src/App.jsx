@@ -123,7 +123,7 @@ function App() {
           </div>
           <p className="eyebrow">{profile.role}</p>
           <h1>
-            I automate the boring
+            I automate the boring{' '}
             <br />
             parts of the web<span>.</span>
           </h1>
@@ -281,7 +281,7 @@ function App() {
         <section id="contact" className="contact reveal">
           <p className="section-label">05 / Contact</p>
           <h2>
-            Have a task that eats
+            Have a task that eats{' '}
             <br />
             your team's time?
           </h2>
