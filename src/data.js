@@ -50,6 +50,24 @@ export const projects = [
     image: finalPointImg,
   },
   {
+    title: 'leadflow',
+    kind: 'Lead capture',
+    text: 'Receives contact forms from any website, saves every lead in a database, alerts the team on Telegram, Discord or email within seconds and sends the customer an automatic reply in Portuguese or English. Spam protection and Excel export included.',
+    tech: ['Python', 'Flask', 'SQLite', 'SMTP'],
+    repo: 'https://github.com/Teixeira1221/leadflow',
+    visual: 'pipeline',
+    steps: ['Form', 'Saved', 'Team alert', 'Auto-reply'],
+  },
+  {
+    title: 'docflow',
+    kind: 'Documents',
+    text: 'Turns an Excel sheet into branded PDF quotes and pro-forma invoices with VAT grouped by rate, emails each one to the right client exactly once and builds a monthly summary in Excel.',
+    tech: ['Python', 'reportlab', 'openpyxl', 'SMTP'],
+    repo: 'https://github.com/Teixeira1221/docflow',
+    visual: 'terminal',
+    lines: ['$ docflow send documents.xlsx --lang pt', '✓ sent ORC-2026-014   998,76 €', '✓ sent PF-2026-031    553,50 €', '✓ summary.xlsx'],
+  },
+  {
     title: 'price-watch',
     kind: 'Automation',
     text: 'Tracks product prices on any online shop and sends a Telegram or Discord alert when a price hits your target or drops sharply. It runs daily on GitHub Actions and keeps the price history in SQLite.',
@@ -129,6 +147,6 @@ export const education = [
 export const skills = [
   { group: 'Languages', items: ['Python', 'JavaScript', 'Java', 'PHP', 'SQL', 'GDScript', 'HTML & CSS'] },
   { group: 'Automation & data', items: ['Web scraping', 'REST APIs', 'Webhooks', 'GitHub Actions', 'pytest', 'Excel / CSV'] },
-  { group: 'Web', items: ['React', 'Vite', 'Bootstrap', 'Yii2', 'Responsive design'] },
+  { group: 'Web', items: ['React', 'Vite', 'Flask', 'Bootstrap', 'Yii2', 'Responsive design'] },
   { group: 'Databases & tools', items: ['MySQL', 'SQLite', 'Git & GitHub', 'Linux', 'Godot'] },
 ]
